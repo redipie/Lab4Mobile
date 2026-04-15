@@ -1,3 +1,80 @@
 <resources>
-    <string name="app_name">Lab4Mobile</string>
+    <string name="app_name">City: Kaliningrad</string>
+    <string name="drawer_subtitle">A compact guide to places worth visiting</string>
+    <string name="drawer_section_main">Main sections</string>
+    <string name="drawer_section_categories">Categories</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_categories">Categories</string>
+    <string name="nav_about">About the app</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_back">Back</string>
+    <string name="action_open_drawer">Open menu</string>
+    <string name="home_about_title">About Kaliningrad</string>
+    <string name="home_section_categories">Popular categories</string>
+    <string name="categories_intro">Browse the categories below. You can also open any of them directly from the side navigation menu.</string>
+    <string name="about_kaliningrad_title">About the app</string>
+    <string name="about_paragraph_one">This app introduces popular places in Kaliningrad and helps users quickly find museums, cafes, parks, family destinations, and shopping centers through convenient in-app navigation.</string>
+    <string name="settings_intro">Choose the appearance mode for the app.</string>
+    <string name="setting_dark_theme">Dark theme</string>
+    <string name="setting_dark_theme_description">Switch between light and dark app themes.</string>
+    <string name="detail_title_fallback">Place details</string>
+    <string name="not_found_title">Nothing found</string>
+    <string name="not_found_category_description">The category was not found. Return to the home screen and try again.</string>
+    <string name="not_found_place_description">The place was not found. The navigation arguments may be invalid.</string>
+
+    <string name="category_museums_title">Museums and history</string>
+    <string name="category_museums_description">Historical and cultural places that are great for getting to know the city.</string>
+    <string name="category_cafes_title">Cafes and coffee</string>
+    <string name="category_cafes_description">Places for breakfast, desserts, coffee, and relaxed breaks in the city center.</string>
+    <string name="category_parks_title">Parks and walks</string>
+    <string name="category_parks_description">Routes for calm walks, outdoor rest, and time near the water or greenery.</string>
+    <string name="category_family_title">Family places</string>
+    <string name="category_family_description">Locations that work well for both adults and children.</string>
+    <string name="category_shopping_title">Shopping centers</string>
+    <string name="category_shopping_description">Convenient places for shopping, food courts, and short indoor breaks.</string>
+
+    <string name="place_ocean_title">Museum of the World Ocean</string>
+    <string name="place_ocean_description">One of the city\'s best-known museums with ships, waterfront exhibits, and large collections about the sea and research.</string>
+    <string name="place_amber_title">Amber Museum</string>
+    <string name="place_amber_description">A compact but rich museum dedicated to the history of amber mining and amber craftsmanship in the region.</string>
+    <string name="place_cathedral_title">Kaliningrad Cathedral</string>
+    <string name="place_cathedral_description">A landmark of Kant Island where architecture, history, and a scenic walking area come together.</string>
+    <string name="place_friedland_title">Friedland Gate Museum</string>
+    <string name="place_friedland_description">A museum inside a historic city gate that gives a strong sense of old Koenigsberg and its urban history.</string>
+
+    <string name="place_croissant_title">Croissant Cafe</string>
+    <string name="place_croissant_description">A popular option for breakfast, pastries, and coffee when you want something simple and central.</string>
+    <string name="place_britannica_title">Britannica Project</string>
+    <string name="place_britannica_description">A cozy spot with a calm atmosphere, suitable for meeting friends or taking a longer lunch break.</string>
+    <string name="place_porto_title">Port-o-Coffee</string>
+    <string name="place_porto_description">A small city coffee shop that works well as a pause between museums and walking routes.</string>
+    <string name="place_madam_title">Madam Bushe</string>
+    <string name="place_madam_description">A cafe with pastries and desserts, convenient after a walk in the center or before shopping.</string>
+
+    <string name="place_central_park_title">Central Park</string>
+    <string name="place_central_park_description">A green area for walking and quiet outdoor rest, especially pleasant in warm weather and on weekends.</string>
+    <string name="place_upper_pond_title">Upper Pond</string>
+    <string name="place_upper_pond_description">One of the most popular city routes for a walk by the water, jogging, or riding scooters.</string>
+    <string name="place_yuzhny_title">South Park</string>
+    <string name="place_yuzhny_description">A spacious park for long walks and family time outdoors.</string>
+    <string name="place_botanical_title">BFU Botanical Garden</string>
+    <string name="place_botanical_description">A quiet and photogenic place with plant collections that is especially interesting in spring and summer.</string>
+
+    <string name="place_zoo_title">Kaliningrad Zoo</string>
+    <string name="place_zoo_description">One of the strongest family destinations in the city, with a large territory and enough activities for half a day.</string>
+    <string name="place_yunost_title">Yunost Park</string>
+    <string name="place_yunost_description">A family-friendly place with attractions, walking paths, and close access to the Upper Pond area.</string>
+    <string name="place_planetarium_title">Bessel Planetarium</string>
+    <string name="place_planetarium_description">A good choice for children and teenagers if you want a trip that mixes fun with learning.</string>
+    <string name="place_puppet_title">Kaliningrad Puppet Theatre</string>
+    <string name="place_puppet_description">A pleasant option for a family cultural visit that can easily be combined with a city-center walk.</string>
+
+    <string name="place_europe_title">Europe Mall</string>
+    <string name="place_europe_description">A large shopping center in the very center of the city with stores, food options, and convenient transport access.</string>
+    <string name="place_plaza_title">Plaza Mall</string>
+    <string name="place_plaza_description">A practical option for quick shopping and a short indoor break in the city center.</string>
+    <string name="place_baltia_title">Baltia Mall</string>
+    <string name="place_baltia_description">A modern shopping center with large stores and a roomy atmosphere for unhurried shopping.</string>
+    <string name="place_akropol_title">Akropol Mall</string>
+    <string name="place_akropol_description">A compact urban shopping center for stores, cafes, and short meetings in a convenient location.</string>
 </resources>
